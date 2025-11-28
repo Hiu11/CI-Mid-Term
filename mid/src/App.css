@@ -1,0 +1,132 @@
+.app {
+  padding: 30px 60px;
+  background: #192026;
+  color: white;
+  font-family: sans-serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border-radius: 999px;
+  margin-bottom: 30px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.nav a {
+  color: #ccc;
+  cursor: pointer;
+  padding-bottom: 3px;
+}
+
+.nav .active {
+  border-bottom: 2px solid #22c55e;
+  color: white;
+}
+
+.search {
+  background: #020617;
+  border: none;
+  outline: none;
+  padding: 6px 16px;
+  border-radius: 999px;
+  color: white;
+}
+
+/* EXPLORE */
+.title {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.sub {
+  color: #9ca3af;
+  margin-bottom: 14px;
+}
+
+.banner {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.banner-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.banner-info {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.85),
+    transparent
+  );
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.banner-info h3 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+/* LIST */
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 16px;
+}
+
+.movie-card {
+  background: #192026;
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  border: 1px solid #8b5cf6;
+}
+
+.active-card {
+  border: 2px solid #22c55e;
+  box-shadow: 0 0 10px #22c55e;
+}
+
+.movie-img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.ep {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.name {
+  font-size: 12px;
+  margin-top: 3px;
+}
